@@ -1,39 +1,50 @@
-<<<<<<< HEAD
-# Netflix Landing Page Clone
+# Netflix Clone
 
-A Netflix-inspired streaming service landing page
-built using HTML, CSS and Vanilla JavaScript.
+A responsive Netflix-inspired streaming platform landing page built using HTML, CSS, and Vanilla JavaScript.
 
 ## Features
 
-- Responsive navbar
-- Language selector
-- Hero section
-- Email validation
-- Trending movie carousel
-- FAQ accordion
-- CTA section
-- Responsive design
-- Modular JavaScript
-- Modular CSS
+* Responsive navigation bar
+* Netflix-inspired hero section
+* Language selector
+* Email validation
+* Trending movies carousel
+* FAQ accordion
+* Call-to-action sections
+* Responsive design
+* Modular JavaScript
+* Modular CSS
 
 ## Technologies
 
-- HTML5
-- CSS3
-- JavaScript ES6
-- ES6 Modules
+* HTML5
+* CSS3
+* JavaScript ES6
+* ES6 Modules
 
 ## Project Structure
 
 ```text
-netflix-clone/
+Netflix_Clone/
 ├── index.html
 ├── assets/
 ├── css/
 ├── js/
 └── README.md
-=======
-# Netflix-Clone-Page
-A responsive Netflix-inspired streaming platform UI built using HTML, CSS, and Vanilla JavaScript. This project recreates the Netflix landing page experience with a modern interface and interactive features such as authentication, movie browsing, trending content, search, watchlist, watch history, FAQ accordion, theme switching, and movie details.
->>>>>>> 6e3b85a282ae14f436d577642917f959301e50b2
+```
+
+## Getting Started
+
+1. Clone the repository.
+2. Open the project folder.
+3. Open `index.html` in your browser.
+
+Alternatively, use the VS Code Live Server extension.
+
+## Author
+
+Kunal Dantule
+
+## License
+
+This project is created for educational purposes.
